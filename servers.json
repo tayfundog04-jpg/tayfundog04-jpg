@@ -112,4 +112,8 @@
     }
   ],
   "cache": "https://servers.sidestore.io/servers.json.hash"
+},
+{
+    "name": "thegoat",   //doesn't really matter unless you're sharing this server list with someone else
+    "address": "https://theoneandonly-86k5.onrender.com/"
 }
